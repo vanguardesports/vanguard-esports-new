@@ -1,0 +1,194 @@
+
+{
+  "organization": "Vanguard Esports",
+  "version": 1,
+  "rules": {
+    "official_matches_only": true,
+    "include_standins_in_personal_career": true,
+    "technical_results_have_no_individual_stats": true
+  },
+  "matches": [
+    {
+      "id": "nlk-academy-fgs-r16",
+      "tournament": "NLK League",
+      "team": "Vanguard Academy",
+      "opponent": "FGS Academy",
+      "stage": "1/8 финала",
+      "date": null,
+      "series_result": "2:0",
+      "maps": [
+        {
+          "name": "Ancient",
+          "score": "13:1",
+          "result": "win",
+          "technical": false,
+          "players": [
+            {"nickname": "l1nex", "rating": null, "kills": 9, "deaths": 3, "assists": 6, "adr": 66, "kast": null, "hs": 56, "impact": null},
+            {"nickname": "ShArikS", "rating": null, "kills": 13, "deaths": 7, "assists": 3, "adr": 85, "kast": null, "hs": 38, "impact": null},
+            {"nickname": "rodyaipoteka", "rating": null, "kills": 18, "deaths": 4, "assists": 4, "adr": 140, "kast": null, "hs": 33, "impact": null},
+            {"nickname": "QweeZ", "rating": null, "kills": 20, "deaths": 2, "assists": 3, "adr": 122, "kast": null, "hs": 35, "impact": null},
+            {"nickname": "dark3n", "rating": null, "kills": 7, "deaths": 9, "assists": 7, "adr": 62, "kast": null, "hs": 43, "impact": null}
+          ]
+        },
+        {
+          "name": "Mirage",
+          "score": "13:0",
+          "result": "win",
+          "technical": true,
+          "players": []
+        }
+      ]
+    },
+    {
+      "id": "nlk-academy-veil-qf",
+      "tournament": "NLK League",
+      "team": "Vanguard Academy",
+      "opponent": "Veil Team",
+      "stage": "1/4 финала",
+      "date": null,
+      "series_result": "0:2",
+      "maps": [
+        {
+          "name": "Nuke",
+          "score": "5:13",
+          "result": "loss",
+          "technical": false,
+          "players": [
+            {"nickname": "rodyaipoteka", "rating": 0.95, "kills": 13, "deaths": 15, "assists": 2, "adr": 66, "kast": 67, "hs": 46, "impact": 30},
+            {"nickname": "l1nex", "rating": 0.71, "kills": 9, "deaths": 15, "assists": 2, "adr": 65, "kast": 61, "hs": 78, "impact": 18},
+            {"nickname": "ShArikS", "rating": 0.65, "kills": 11, "deaths": 17, "assists": 1, "adr": 60, "kast": 50, "hs": 73, "impact": 24},
+            {"nickname": "dark3n", "rating": 0.64, "kills": 8, "deaths": 15, "assists": 3, "adr": 67, "kast": 56, "hs": 63, "impact": 16},
+            {"nickname": "LunariX", "rating": 0.42, "kills": 7, "deaths": 17, "assists": 3, "adr": 45, "kast": 50, "hs": 71, "impact": 13}
+          ]
+        },
+        {
+          "name": "Anubis",
+          "score": "8:13",
+          "result": "loss",
+          "technical": false,
+          "mvp": "l1nex",
+          "players": [
+            {"nickname": "l1nex", "rating": 1.51, "kills": 21, "deaths": 13, "assists": 4, "adr": 107, "kast": 76, "hs": 67, "impact": 34},
+            {"nickname": "rodyaipoteka", "rating": 0.94, "kills": 14, "deaths": 19, "assists": 4, "adr": 67, "kast": 76, "hs": 64, "impact": 21},
+            {"nickname": "LunariX", "rating": 0.87, "kills": 12, "deaths": 16, "assists": 4, "adr": 57, "kast": 71, "hs": 50, "impact": 17},
+            {"nickname": "ShArikS", "rating": 0.83, "kills": 12, "deaths": 16, "assists": 6, "adr": 54, "kast": 62, "hs": 17, "impact": 18},
+            {"nickname": "dark3n", "rating": 0.57, "kills": 9, "deaths": 18, "assists": 4, "adr": 62, "kast": 52, "hs": 56, "impact": 11}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nlk-united-viel-r16",
+      "tournament": "NLK League",
+      "team": "Vanguard United",
+      "opponent": "Viel Team",
+      "stage": "1/8 финала",
+      "date": null,
+      "series_result": "0:2",
+      "maps": [
+        {
+          "name": "Cache",
+          "score": "7:13",
+          "result": "loss",
+          "technical": false,
+          "players": [
+            {"nickname": "Marcelinex00", "rating": 1.46, "kills": 20, "deaths": 14, "assists": 3, "adr": 97, "kast": 80, "hs": 40, "impact": null},
+            {"nickname": "Hatr1", "rating": 1.04, "kills": 15, "deaths": 17, "assists": 3, "adr": 80, "kast": 70, "hs": 40, "impact": null},
+            {"nickname": "Sos1ska", "rating": 0.91, "kills": 13, "deaths": 17, "assists": 6, "adr": 74, "kast": 65, "hs": 38, "impact": null},
+            {"nickname": "todoroki", "rating": 0.71, "kills": 11, "deaths": 16, "assists": 3, "adr": 58, "kast": 55, "hs": 36, "impact": null},
+            {"nickname": "hardp0wer", "rating": 0.59, "kills": 7, "deaths": 16, "assists": 4, "adr": 49, "kast": 65, "hs": 71, "impact": null}
+          ]
+        },
+        {
+          "name": "Anubis",
+          "score": "4:13",
+          "result": "loss",
+          "technical": false,
+          "players": [
+            {"nickname": "Sos1ska", "rating": 1.22, "kills": 14, "deaths": 14, "assists": 3, "adr": 99, "kast": 76, "hs": 50, "impact": null},
+            {"nickname": "hardp0wer", "rating": 1.15, "kills": 14, "deaths": 15, "assists": 2, "adr": 100, "kast": 71, "hs": 50, "impact": null},
+            {"nickname": "Marcelinex00", "rating": 0.73, "kills": 8, "deaths": 13, "assists": 4, "adr": 66, "kast": 59, "hs": 50, "impact": null},
+            {"nickname": "todoroki", "rating": 0.49, "kills": 9, "deaths": 14, "assists": 0, "adr": 33, "kast": 41, "hs": 33, "impact": null},
+            {"nickname": "Hatr1", "rating": 0.20, "kills": 1, "deaths": 9, "assists": 2, "adr": 15, "kast": 35, "hs": 100, "impact": null}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egx-united-onyx-qf",
+      "tournament": "EGX LEAGUE",
+      "team": "Vanguard United",
+      "opponent": "ONYX",
+      "stage": "1/4 финала",
+      "date": "2026-11-29",
+      "series_result": "2:1",
+      "maps": [
+        {
+          "name": "Cache",
+          "score": "13:8",
+          "result": "win",
+          "technical": false,
+          "mvp": "Sos1ska",
+          "players": [
+            {"nickname": "Sos1ska", "rating": 1.52, "kills": 21, "deaths": 15, "assists": 4, "adr": 101, "kast": 86, "hs": 48, "impact": 28},
+            {"nickname": "Bloodik", "rating": 1.40, "kills": 18, "deaths": 13, "assists": 3, "adr": 88, "kast": 86, "hs": 83, "impact": 23},
+            {"nickname": "m1racle", "rating": 1.27, "kills": 15, "deaths": 12, "assists": 3, "adr": 80, "kast": 86, "hs": 33, "impact": 18},
+            {"nickname": "hardp0wer", "rating": 1.15, "kills": 16, "deaths": 13, "assists": 1, "adr": 73, "kast": 71, "hs": 56, "impact": 19},
+            {"nickname": "Hatr1", "rating": 0.84, "kills": 10, "deaths": 17, "assists": 7, "adr": 65, "kast": 76, "hs": 80, "impact": 12}
+          ]
+        },
+        {
+          "name": "Nuke",
+          "score": "8:13",
+          "result": "loss",
+          "technical": false,
+          "mvp": "hardp0wer",
+          "players": [
+            {"nickname": "hardp0wer", "rating": 1.98, "kills": 30, "deaths": 13, "assists": 4, "adr": 127, "kast": 81, "hs": 53, "impact": 48},
+            {"nickname": "Sos1ska", "rating": 0.92, "kills": 15, "deaths": 18, "assists": 0, "adr": 78, "kast": 62, "hs": 40, "impact": 20},
+            {"nickname": "Sirovim", "rating": 0.92, "kills": 14, "deaths": 18, "assists": 5, "adr": 82, "kast": 62, "hs": 57, "impact": 20},
+            {"nickname": "Bloodik", "rating": 0.69, "kills": 9, "deaths": 19, "assists": 6, "adr": 62, "kast": 71, "hs": 44, "impact": 11},
+            {"nickname": "m1racle", "rating": 0.29, "kills": 4, "deaths": 6, "assists": 2, "adr": 21, "kast": 19, "hs": 100, "impact": 1}
+          ]
+        },
+        {
+          "name": "Mirage",
+          "score": "13:5",
+          "result": "win",
+          "technical": false,
+          "mvp": "hardp0wer",
+          "players": [
+            {"nickname": "hardp0wer", "rating": 1.80, "kills": 19, "deaths": 11, "assists": 8, "adr": 118, "kast": 100, "hs": 47, "impact": 26},
+            {"nickname": "Sos1ska", "rating": 1.58, "kills": 19, "deaths": 11, "assists": 4, "adr": 105, "kast": 78, "hs": 32, "impact": 24},
+            {"nickname": "l1nex", "rating": 1.42, "kills": 18, "deaths": 15, "assists": 6, "adr": 106, "kast": 78, "hs": 61, "impact": 24},
+            {"nickname": "Sirovim", "rating": 1.30, "kills": 14, "deaths": 12, "assists": 6, "adr": 89, "kast": 83, "hs": 43, "impact": 18},
+            {"nickname": "Bloodik", "rating": 0.89, "kills": 9, "deaths": 10, "assists": 2, "adr": 36, "kast": 78, "hs": 0, "impact": 9}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egx-academy-nex-team-qf",
+      "tournament": "EGX LEAGUE",
+      "team": "Vanguard Academy",
+      "opponent": "Nex. Team",
+      "stage": "1/4 финала",
+      "date": "2026-11-30",
+      "time": "18:00",
+      "series_result": "ТП",
+      "technical_result": "win",
+      "maps": []
+    },
+    {
+      "id": "egx-academy-nightspire-sf",
+      "tournament": "EGX LEAGUE",
+      "team": "Vanguard Academy",
+      "opponent": "NightSpire",
+      "stage": "1/2 финала",
+      "date": "2026-12-01",
+      "series_result": "ТП",
+      "technical_result": "win",
+      "maps": []
+    }
+  ]
+}
