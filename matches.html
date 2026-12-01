@@ -2,323 +2,328 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
-<meta name="description" content="Матчи, результаты и турниры Vanguard Esports по Counter-Strike 2.">
-<title>MATCHES — VANGUARD ESPORTS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Матчи Vanguard Esports по Counter-Strike 2: результаты, расписание и турнирные выступления.">
+  <title>Матчи — Vanguard Esports</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
 <div id="loader">
-    <div class="loader-logo">VANGUARD</div>
-    <div class="loader-caption">MORE THAN A TEAM</div>
+  <div class="loader-logo">VANGUARD</div>
+  <div class="loader-caption">MORE THAN A TEAM</div>
 </div>
 
 <header class="header">
-    <a href="index.html" class="brand">
-        <div class="brand-symbol">VT</div>
-        <div class="brand-name">VANGUARD<span>ESPORTS</span></div>
-    </a>
+  <a href="index.html" class="brand">
+    <div class="brand-symbol">VT</div>
+    <div class="brand-name">VANGUARD<span>ESPORTS</span></div>
+  </a>
 
-    <nav class="navigation">
-        <a href="index.html">HOME</a>
-        <a href="teams.html">TEAMS</a>
-        <a href="matches.html">MATCHES</a>
-        <a href="news.html">NEWS</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
+  <nav class="navigation">
+    <a href="index.html">ГЛАВНАЯ</a>
+    <a href="teams.html">СОСТАВЫ</a>
+    <a href="matches.html" class="active">МАТЧИ</a>
+    <a href="stats.html">СТАТИСТИКА</a>
+    <a href="players.html">ИГРОКИ</a>
+    <a href="news.html">НОВОСТИ</a>
+    <a href="awards.html">НАГРАДЫ</a>
+    <a href="about.html">О НАС</a>
+  </nav>
 
-    <a href="contacts.html" class="header-contact">CONTACT US ↗</a>
-    <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+  <a href="contacts.html" class="header-contact">КОНТАКТЫ ↗</a>
+  <button class="menu-button" id="menuButton" aria-label="Открыть меню">☰</button>
 </header>
 
-<main>
+<main id="main">
 
-<!-- HERO -->
+  <!-- ГЛАВНЫЙ ЭКРАН -->
 
-<section class="hero matches-hero">
+  <section class="hero matches-hero">
     <div class="hero-background"></div>
 
     <div class="hero-content">
-        <div class="hero-overline">VANGUARD ESPORTS / COMPETITIVE HISTORY</div>
+      <div class="hero-overline">
+        <span class="status-dot"></span>
+        VANGUARD ESPORTS / ЦЕНТР МАТЧЕЙ
+      </div>
 
-        <h1>MATCH<br><span>CENTER.</span></h1>
+      <h1>
+        THE<br>
+        <span>COMPETITION.</span>
+      </h1>
 
-        <p>
-            Every match matters.
-            Every result is part of our journey.
-        </p>
+      <p>
+        Каждый матч — возможность стать сильнее.
+        Следите за выступлениями составов Vanguard,
+        результатами и турнирным путём организации.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#match-center" class="button-primary">РЕЗУЛЬТАТЫ ↓</a>
+        <a href="stats.html" class="button-secondary">СТАТИСТИКА</a>
+      </div>
     </div>
 
     <div class="hero-index">03 / MATCH CENTER</div>
-    <div class="hero-scroll">SCROLL TO EXPLORE ↓</div>
-</section>
+    <div class="hero-scroll">ИСТОРИЯ МАТЧЕЙ ↓</div>
+  </section>
 
-<!-- INTRO -->
+  <!-- ВВЕДЕНИЕ -->
 
-<section class="intro">
-    <div class="section-label">THE COMPETITIVE JOURNEY</div>
+  <section class="intro">
+    <div class="section-label">СОРЕВНОВАТЕЛЬНЫЙ ПУТЬ</div>
 
-    <h2>PLAY.<br>COMPETE.<br><span>PROGRESS.</span></h2>
+    <h2>ИГРАЕМ.<br><span>РАСТЁМ. ПОБЕЖДАЕМ.</span></h2>
 
     <p>
-        Follow Vanguard Esports across tournaments,
-        qualifiers and competitive matches.
+      Здесь собраны результаты матчей Vanguard Esports,
+      выступления наших составов и информация
+      о соревнованиях, в которых участвует организация.
     </p>
-</section>
+  </section>
 
-<!-- MATCH CENTER -->
+  <!-- ЦЕНТР МАТЧЕЙ -->
 
-<section class="match-center">
+  <section class="match-center" id="match-center">
 
     <div class="match-section-heading">
-        <div>
-            <div class="section-label">01 — MATCH DATABASE</div>
-            <h2>MATCH <span>CENTER</span></h2>
-        </div>
+      <div>
+        <div class="section-label">01 — РЕЗУЛЬТАТЫ</div>
+        <h2>ИСТОРИЯ<br><span>МАТЧЕЙ.</span></h2>
+      </div>
 
-        <div class="match-counter">
-            VANGUARD ESPORTS / CS2
-        </div>
+      <div class="match-counter">ОФИЦИАЛЬНЫЕ РЕЗУЛЬТАТЫ</div>
     </div>
-
-    <!-- FILTERS -->
 
     <div class="match-filters">
-        <button class="match-filter active" data-team="all">ALL TEAMS</button>
-        <button class="match-filter" data-team="main">MAIN</button>
-        <button class="match-filter" data-team="academy">ACADEMY</button>
-        <button class="match-filter" data-team="junior">JUNIOR</button>
-        <button class="match-filter" data-team="united">UNITED</button>
+      <button class="match-filter active" data-team="all">ВСЕ</button>
+      <button class="match-filter" data-team="main">MAIN</button>
+      <button class="match-filter" data-team="academy">ACADEMY</button>
+      <button class="match-filter" data-team="junior">JUNIOR</button>
+      <button class="match-filter" data-team="united">UNITED</button>
     </div>
-
-    <!-- UPCOMING -->
 
     <div class="match-category">
-        <div class="match-category-title">
-            <span>02 / UPCOMING</span>
-            <span>ПРЕДСТОЯЩИЕ МАТЧИ</span>
-        </div>
+      <div class="match-category-title">ЗАВЕРШЁННЫЕ МАТЧИ</div>
 
-        <div class="match-empty" data-category="upcoming">
-            <div class="empty-symbol">—</div>
-            <h3>NO MATCHES SCHEDULED</h3>
-            <p>
-                Информация о следующих матчах появится здесь
-                после подтверждения расписания.
-            </p>
-        </div>
+      <div class="match-list">
+
+        <!-- ACADEMY -->
+
+        <article class="match-card" data-team="academy">
+
+          <div class="match-card-top">
+            <span>VANGUARD ACADEMY</span>
+            <span class="match-result-label win">ПОБЕДА</span>
+          </div>
+
+          <div class="match-main">
+            <div class="match-side">
+              <div class="match-team-logo">VT</div>
+              <div>
+                <span>VANGUARD</span>
+                <strong>ACADEMY</strong>
+              </div>
+            </div>
+
+            <div class="match-score">
+              <strong>2 : 0</strong>
+              <span>BO3</span>
+            </div>
+
+            <div class="match-side opponent">
+              <div>
+                <span>СОПЕРНИК</span>
+                <strong>НЕ УКАЗАН</strong>
+              </div>
+              <div class="opponent-logo">?</div>
+            </div>
+          </div>
+
+          <div class="match-maps">
+            <span>ANCIENT <strong>13 : 1</strong></span>
+            <span>ВТОРАЯ КАРТА <strong>ТЕХ. ПОБЕДА</strong></span>
+          </div>
+
+          <div class="match-card-bottom">
+            <span>РЕЗУЛЬТАТ ПОДТВЕРЖДЁН</span>
+            <span>ACADEMY / ПОБЕДА 2:0</span>
+          </div>
+
+        </article>
+
+        <!-- UNITED -->
+
+        <article class="match-card" data-team="united">
+
+          <div class="match-card-top">
+            <span>VANGUARD UNITED</span>
+            <span class="match-result-label loss">ПОРАЖЕНИЕ</span>
+          </div>
+
+          <div class="match-main">
+            <div class="match-side">
+              <div class="match-team-logo">VT</div>
+              <div>
+                <span>VANGUARD</span>
+                <strong>UNITED</strong>
+              </div>
+            </div>
+
+            <div class="match-score">
+              <strong>0 : 2</strong>
+              <span>BO3</span>
+            </div>
+
+            <div class="match-side opponent">
+              <div>
+                <span>СОПЕРНИК</span>
+                <strong>НЕ УКАЗАН</strong>
+              </div>
+              <div class="opponent-logo">?</div>
+            </div>
+          </div>
+
+          <div class="match-maps">
+            <span>CACHE <strong>7 : 13</strong></span>
+            <span>ANUBIS <strong>4 : 13</strong></span>
+          </div>
+
+          <div class="match-card-bottom">
+            <span>РЕЗУЛЬТАТ ПОДТВЕРЖДЁН</span>
+            <span>UNITED / ПОРАЖЕНИЕ 0:2</span>
+          </div>
+
+        </article>
+
+      </div>
     </div>
 
-    <!-- RESULTS -->
-
-    <div class="match-category">
-        <div class="match-category-title">
-            <span>03 / RESULTS</span>
-            <span>ПОСЛЕДНИЕ РЕЗУЛЬТАТЫ</span>
-        </div>
-
-        <div class="match-list">
-
-            <!-- MATCH 1 -->
-
-            <article class="match-card" data-team="academy">
-                <div class="match-card-top">
-                    <span>VANGUARD ACADEMY</span>
-                    <span class="match-result-label win">VICTORY</span>
-                </div>
-
-                <div class="match-main">
-                    <div class="match-side">
-                        <div class="match-team-logo">VT</div>
-                        <div>
-                            <h3>VANGUARD</h3>
-                            <span>ACADEMY</span>
-                        </div>
-                    </div>
-
-                    <div class="match-score">
-                        <strong>2 : 0</strong>
-                        <span>BO3</span>
-                    </div>
-
-                    <div class="match-side opponent">
-                        <div>
-                            <h3>OPPONENT</h3>
-                            <span>TEAM</span>
-                        </div>
-                        <div class="opponent-logo">?</div>
-                    </div>
-                </div>
-
-                <div class="match-maps">
-                    <span>ANCIENT <strong>13 : 1</strong></span>
-                    <span>MAP 2 <strong>FORFEIT</strong></span>
-                </div>
-
-                <div class="match-card-bottom">
-                    <span>TOURNAMENT MATCH</span>
-                    <span>OFFICIAL RESULT</span>
-                </div>
-            </article>
-
-            <!-- MATCH 2 -->
-
-            <article class="match-card" data-team="united">
-                <div class="match-card-top">
-                    <span>VANGUARD UNITED</span>
-                    <span class="match-result-label loss">DEFEAT</span>
-                </div>
-
-                <div class="match-main">
-                    <div class="match-side">
-                        <div class="match-team-logo">VT</div>
-                        <div>
-                            <h3>VANGUARD</h3>
-                            <span>UNITED</span>
-                        </div>
-                    </div>
-
-                    <div class="match-score">
-                        <strong>0 : 2</strong>
-                        <span>BO3</span>
-                    </div>
-
-                    <div class="match-side opponent">
-                        <div>
-                            <h3>OPPONENT</h3>
-                            <span>TEAM</span>
-                        </div>
-                        <div class="opponent-logo">?</div>
-                    </div>
-                </div>
-
-                <div class="match-maps">
-                    <span>CACHE <strong>7 : 13</strong></span>
-                    <span>ANUBIS <strong>4 : 13</strong></span>
-                </div>
-
-                <div class="match-card-bottom">
-                    <span>TOURNAMENT MATCH</span>
-                    <span>OFFICIAL RESULT</span>
-                </div>
-            </article>
-
-        </div>
+    <div class="match-empty" hidden>
+      <div class="empty-symbol">—</div>
+      <p>Для выбранного состава пока нет опубликованных результатов.</p>
     </div>
 
-</section>
+  </section>
 
-<!-- TOURNAMENTS -->
+  <!-- ТУРНИРЫ -->
 
-<section class="tournament-section">
+  <section class="tournament-section">
 
-    <div class="section-label">04 — COMPETITIVE EVENTS</div>
-
-    <h2>OUR <span>TOURNAMENTS.</span></h2>
-
-    <p class="tournament-intro">
-        The competitions that shape our journey.
-    </p>
+    <div class="tournament-intro">
+      <div class="section-label">02 — ТУРНИРНАЯ ДЕЯТЕЛЬНОСТЬ</div>
+      <h2>НАША<br><span>АРЕНА.</span></h2>
+      <p>
+        Турниры и соревнования, в которых принимают участие
+        составы Vanguard Esports.
+      </p>
+    </div>
 
     <div class="tournament-grid">
 
-        <article class="tournament-card">
-            <div class="tournament-number">01</div>
-            <div class="tournament-info">
-                <span>CHAMPIONSHIP</span>
-                <h3>TET EPL</h3>
-                <p>Vanguard Main — 1st Place</p>
-            </div>
-            <div class="tournament-achievement">1<sup>ST</sup></div>
-        </article>
+      <article class="tournament-card">
+        <span class="tournament-number">01 / MAIN</span>
+        <div class="tournament-info">
+          <h3>TET EPL</h3>
+          <p>Турнирное выступление Vanguard Main.</p>
+        </div>
+        <div class="tournament-achievement">
+          <strong>1 МЕСТО</strong>
+          <span>01.11.2026</span>
+        </div>
+      </article>
 
-        <article class="tournament-card">
-            <div class="tournament-number">02</div>
-            <div class="tournament-info">
-                <span>LEAGUE</span>
-                <h3>NLK LEAGUE</h3>
-                <p>Vanguard Academy / United</p>
-            </div>
-            <div class="tournament-achievement">—</div>
-        </article>
+      <article class="tournament-card">
+        <span class="tournament-number">02 / ACADEMY</span>
+        <div class="tournament-info">
+          <h3>NLK LEAGUE</h3>
+          <p>Участие Vanguard Academy в соревновании.</p>
+        </div>
+        <div class="tournament-achievement">
+          <strong>УЧАСТИЕ</strong>
+          <span>РЕЗУЛЬТАТЫ ОБНОВЛЯЮТСЯ</span>
+        </div>
+      </article>
 
-        <article class="tournament-card">
-            <div class="tournament-number">03</div>
-            <div class="tournament-info">
-                <span>LAN QUALIFIER</span>
-                <h3>CYBERCLASH S3</h3>
-                <p>Vanguard Academy</p>
-            </div>
-            <div class="tournament-achievement">—</div>
-        </article>
+      <article class="tournament-card">
+        <span class="tournament-number">03 / UNITED</span>
+        <div class="tournament-info">
+          <h3>NLK LEAGUE</h3>
+          <p>Участие Vanguard United в соревновании.</p>
+        </div>
+        <div class="tournament-achievement">
+          <strong>УЧАСТИЕ</strong>
+          <span>РЕЗУЛЬТАТЫ ОБНОВЛЯЮТСЯ</span>
+        </div>
+      </article>
 
-        <article class="tournament-card">
-            <div class="tournament-number">04</div>
-            <div class="tournament-info">
-                <span>LEAGUE</span>
-                <h3>EGX LEAGUE</h3>
-                <p>Vanguard Academy</p>
-            </div>
-            <div class="tournament-achievement">—</div>
-        </article>
+      <article class="tournament-card">
+        <span class="tournament-number">04 / ACADEMY</span>
+        <div class="tournament-info">
+          <h3>CYBERCLASH S3</h3>
+          <p>Открытая квалификация для Vanguard Academy.</p>
+        </div>
+        <div class="tournament-achievement">
+          <strong>УЧАСТИЕ</strong>
+          <span>КВАЛИФИКАЦИЯ</span>
+        </div>
+      </article>
+
+      <article class="tournament-card">
+        <span class="tournament-number">05 / ACADEMY</span>
+        <div class="tournament-info">
+          <h3>EGX LEAGUE</h3>
+          <p>Соревновательное направление Vanguard Academy.</p>
+        </div>
+        <div class="tournament-achievement">
+          <strong>УЧАСТИЕ</strong>
+          <span>РЕЗУЛЬТАТЫ ОБНОВЛЯЮТСЯ</span>
+        </div>
+      </article>
 
     </div>
-</section>
+  </section>
 
-<!-- FINAL -->
+  <!-- ФИНАЛ -->
 
-<section class="match-final">
-    <div class="section-label">MORE THAN A TEAM</div>
-    <h2>THE NEXT<br><span>CHAPTER.</span></h2>
-    <p>Our story is still being written.</p>
-    <a href="teams.html" class="match-cta">EXPLORE OUR TEAMS ↗</a>
-</section>
+  <section class="match-final">
+    <div class="section-label">VANGUARD ESPORTS</div>
+
+    <h2>EVERY MATCH<br><span>MATTERS.</span></h2>
+
+    <p>
+      Следите за развитием организации
+      и новыми соревновательными результатами.
+    </p>
+
+    <div class="match-cta">
+      <a href="stats.html" class="button-primary">СТАТИСТИКА ↗</a>
+      <a href="teams.html" class="button-secondary">НАШИ СОСТАВЫ</a>
+    </div>
+  </section>
 
 </main>
 
 <footer class="footer">
-    <div class="footer-brand">VANGUARD<span> ESPORTS</span></div>
-    <p>MORE THAN A TEAM.</p>
+  <div class="footer-brand">VANGUARD<span> ESPORTS</span></div>
+  <p>MORE THAN A TEAM.</p>
 
-    <div class="footer-bottom">
-        <span>© 2026 VANGUARD ESPORTS</span>
-        <span>BUILT WITH AMBITION.</span>
-    </div>
+  <div class="footer-bottom">
+    <span>© 2026 VANGUARD ESPORTS</span>
+    <span>СОЗДАНО С АМБИЦИЯМИ.</span>
+  </div>
 </footer>
 
 <script src="assets/js/main.js"></script>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-    const filters = document.querySelectorAll(".match-filter");
-    const cards = document.querySelectorAll(".match-card");
-
-    filters.forEach(filter => {
-        filter.addEventListener("click", () => {
-            filters.forEach(item => item.classList.remove("active"));
-            filter.classList.add("active");
-
-            const selectedTeam = filter.dataset.team;
-
-            cards.forEach(card => {
-                const matches = selectedTeam === "all" ||
-                    card.dataset.team === selectedTeam;
-
-                card.style.display = matches ? "block" : "none";
-            });
-        });
-    });
-});
-</script>
 
 </body>
 </html>
