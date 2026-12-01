@@ -2,315 +2,300 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#080808">
-    <meta name="description" content="Последние новости, объявления и события Vanguard Esports.">
-    <title>NEWS — VANGUARD ESPORTS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Официальные новости Vanguard Esports: объявления, составы, турниры и события организации.">
+  <title>Новости — Vanguard Esports</title>
 
-    <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
 <div id="loader">
-    <div class="loader-logo">VANGUARD</div>
-    <div class="loader-caption">MORE THAN A TEAM</div>
+  <div class="loader-logo">VANGUARD</div>
+  <div class="loader-caption">MORE THAN A TEAM</div>
 </div>
 
 <header class="header">
-    <a href="index.html" class="brand">
-        <div class="brand-symbol">VT</div>
-        <div class="brand-name">VANGUARD<span>ESPORTS</span></div>
-    </a>
+  <a href="index.html" class="brand">
+    <div class="brand-symbol">VT</div>
+    <div class="brand-name">VANGUARD<span>ESPORTS</span></div>
+  </a>
 
-    <nav class="navigation">
-        <a href="index.html">HOME</a>
-        <a href="teams.html">TEAMS</a>
-        <a href="matches.html">MATCHES</a>
-        <a href="news.html">NEWS</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
+  <nav class="navigation">
+    <a href="index.html">ГЛАВНАЯ</a>
+    <a href="teams.html">СОСТАВЫ</a>
+    <a href="matches.html">МАТЧИ</a>
+    <a href="stats.html">СТАТИСТИКА</a>
+    <a href="players.html">ИГРОКИ</a>
+    <a href="news.html" class="active">НОВОСТИ</a>
+    <a href="awards.html">НАГРАДЫ</a>
+    <a href="about.html">О НАС</a>
+  </nav>
 
-    <a href="contacts.html" class="header-contact">CONTACT US ↗</a>
-    <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+  <a href="contacts.html" class="header-contact">КОНТАКТЫ ↗</a>
+  <button class="menu-button" id="menuButton" aria-label="Открыть меню">☰</button>
 </header>
 
-<main>
+<main id="main">
 
-    <!-- NEWS HERO -->
+  <!-- ГЛАВНЫЙ ЭКРАН -->
 
-    <section class="hero news-hero">
-        <div class="hero-background"></div>
+  <section class="hero news-hero">
+    <div class="hero-background"></div>
 
-        <div class="hero-content">
-            <div class="hero-overline">VANGUARD ESPORTS / OFFICIAL MEDIA</div>
+    <div class="hero-content">
+      <div class="hero-overline">
+        <span class="status-dot"></span>
+        VANGUARD ESPORTS / НОВОСТИ
+      </div>
 
-            <h1>THE<br><span>NEWS.</span></h1>
+      <h1>
+        THE<br>
+        <span>NEWSROOM.</span>
+      </h1>
 
-            <p>
-                Stories, announcements and important moments
-                from inside Vanguard Esports.
-            </p>
+      <p>
+        Все важные события Vanguard Esports
+        в одном месте. Объявления, изменения составов,
+        турниры и новости организации.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#news-feed" class="button-primary">ЧИТАТЬ НОВОСТИ ↓</a>
+        <a href="matches.html" class="button-secondary">РЕЗУЛЬТАТЫ МАТЧЕЙ</a>
+      </div>
+    </div>
+
+    <div class="hero-index">04 / NEWSROOM</div>
+    <div class="hero-scroll">ПОСЛЕДНИЕ СОБЫТИЯ ↓</div>
+  </section>
+
+  <!-- ВВЕДЕНИЕ -->
+
+  <section class="intro">
+    <div class="section-label">ИНФОРМАЦИОННЫЙ ЦЕНТР</div>
+
+    <h2>ВСЁ ВАЖНОЕ.<br><span>В ОДНОМ МЕСТЕ.</span></h2>
+
+    <p>
+      Следите за развитием Vanguard Esports:
+      от изменений в составах и новых сотрудников
+      до турнирных результатов и официальных объявлений.
+    </p>
+  </section>
+
+  <!-- ГЛАВНАЯ ПУБЛИКАЦИЯ -->
+
+  <section class="news-featured-section">
+
+    <div class="news-section-heading">
+      <div>
+        <div class="section-label">01 — ГЛАВНОЕ</div>
+        <h2>В ЦЕНТРЕ<br><span>ВНИМАНИЯ.</span></h2>
+      </div>
+
+      <div class="news-section-index">V / NEWS</div>
+    </div>
+
+    <article class="featured-news">
+
+      <div class="featured-news-image">
+        <div class="featured-image-placeholder">
+          <span>VANGUARD</span>
+          <strong>MORE THAN A TEAM.</strong>
+        </div>
+      </div>
+
+      <div class="featured-news-content">
+        <div class="news-meta">
+          <span>ОРГАНИЗАЦИЯ</span>
+          <span>ОФИЦИАЛЬНО</span>
         </div>
 
-        <div class="hero-index">04 / NEWSROOM</div>
-        <div class="hero-scroll">SCROLL TO EXPLORE ↓</div>
-    </section>
-
-    <!-- INTRO -->
-
-    <section class="intro">
-        <div class="section-label">OFFICIAL VANGUARD MEDIA</div>
-
-        <h2>OUR STORY.<br>OUR <span>VOICE.</span></h2>
+        <h3>ИСТОРИЯ VANGUARD ПРОДОЛЖАЕТСЯ.</h3>
 
         <p>
-            Follow the development of our organization,
-            competitive achievements, roster changes
-            and important announcements.
-        </p>
-    </section>
-
-    <!-- FEATURED NEWS -->
-
-    <section class="news-featured-section">
-
-        <div class="news-section-heading">
-            <div>
-                <div class="section-label">01 — EDITOR'S PICK</div>
-                <h2>FEATURED <span>STORY.</span></h2>
-            </div>
-
-            <span class="news-section-index">VAN / 001</span>
-        </div>
-
-        <article class="featured-news">
-            <div class="featured-news-image">
-                <div class="featured-image-placeholder">
-                    <span>VANGUARD</span>
-                    <strong>MORE THAN A TEAM</strong>
-                </div>
-            </div>
-
-            <div class="featured-news-content">
-                <div class="news-meta">
-                    <span>ORGANIZATION</span>
-                    <span>OFFICIAL</span>
-                </div>
-
-                <h3>THE NEXT CHAPTER OF VANGUARD ESPORTS</h3>
-
-                <p>
-                    История Vanguard продолжается.
-                    Следите за развитием организации,
-                    нашими составами и новыми достижениями.
-                </p>
-
-                <div class="news-featured-footer">
-                    <span>VANGUARD MEDIA</span>
-                    <span>FEATURED PUBLICATION</span>
-                </div>
-            </div>
-        </article>
-
-    </section>
-
-    <!-- NEWS FEED -->
-
-    <section class="news-feed-section">
-
-        <div class="news-section-heading">
-            <div>
-                <div class="section-label">02 — LATEST UPDATES</div>
-                <h2>LATEST <span>NEWS.</span></h2>
-            </div>
-        </div>
-
-        <!-- CATEGORY FILTERS -->
-
-        <div class="news-filters">
-            <button class="news-filter active" data-category="all">ALL NEWS</button>
-            <button class="news-filter" data-category="organization">ORGANIZATION</button>
-            <button class="news-filter" data-category="teams">TEAMS</button>
-            <button class="news-filter" data-category="tournaments">TOURNAMENTS</button>
-            <button class="news-filter" data-category="announcements">ANNOUNCEMENTS</button>
-        </div>
-
-        <!-- ARTICLES -->
-
-        <div class="news-grid">
-
-            <article class="news-card" data-category="organization">
-                <div class="news-card-image">
-                    <span>VANGUARD / 01</span>
-                </div>
-
-                <div class="news-card-content">
-                    <div class="news-meta">
-                        <span>ORGANIZATION</span>
-                        <span>OFFICIAL</span>
-                    </div>
-
-                    <h3>VANGUARD ESPORTS — FOUR MONTHS OF DEVELOPMENT</h3>
-
-                    <p>
-                        Путь организации, развитие структуры
-                        и новые цели Vanguard Esports.
-                    </p>
-
-                    <div class="news-card-footer">
-                        <span>VANGUARD MEDIA</span>
-                        <span>READ MORE ↗</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="news-card" data-category="teams">
-                <div class="news-card-image">
-                    <span>VANGUARD / 02</span>
-                </div>
-
-                <div class="news-card-content">
-                    <div class="news-meta">
-                        <span>TEAMS</span>
-                        <span>ROSTER UPDATE</span>
-                    </div>
-
-                    <h3>OUR COMPETITIVE DIVISIONS</h3>
-
-                    <p>
-                        Знакомство с соревновательной структурой
-                        Vanguard Esports и нашими составами.
-                    </p>
-
-                    <div class="news-card-footer">
-                        <span>VANGUARD MEDIA</span>
-                        <a href="teams.html">VIEW TEAMS ↗</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="news-card" data-category="tournaments">
-                <div class="news-card-image">
-                    <span>VANGUARD / 03</span>
-                </div>
-
-                <div class="news-card-content">
-                    <div class="news-meta">
-                        <span>TOURNAMENTS</span>
-                        <span>ACHIEVEMENT</span>
-                    </div>
-
-                    <h3>TET EPL — FIRST PLACE</h3>
-
-                    <p>
-                        Vanguard Main занимает первое место
-                        на турнире TET EPL.
-                    </p>
-
-                    <div class="news-card-footer">
-                        <span>VANGUARD MEDIA</span>
-                        <a href="matches.html">MATCH CENTER ↗</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="news-card" data-category="announcements">
-                <div class="news-card-image">
-                    <span>VANGUARD / 04</span>
-                </div>
-
-                <div class="news-card-content">
-                    <div class="news-meta">
-                        <span>ANNOUNCEMENTS</span>
-                        <span>COMING SOON</span>
-                    </div>
-
-                    <h3>NEW CHAPTER. NEW AMBITIONS.</h3>
-
-                    <p>
-                        Новые проекты, развитие медиа
-                        и следующие этапы организации.
-                    </p>
-
-                    <div class="news-card-footer">
-                        <span>VANGUARD MEDIA</span>
-                        <span>VANGUARD ESPORTS</span>
-                    </div>
-                </div>
-            </article>
-
-        </div>
-
-        <div class="news-empty" hidden>
-            <span>—</span>
-            <h3>NO PUBLICATIONS FOUND</h3>
-            <p>В этой категории пока нет публикаций.</p>
-        </div>
-
-    </section>
-
-    <!-- MEDIA STATEMENT -->
-
-    <section class="news-statement">
-        <div class="section-label">MORE THAN A TEAM</div>
-
-        <h2>WE ARE<br><span>VANGUARD.</span></h2>
-
-        <p>
-            Every achievement has a story.
-            Every story moves us forward.
+          На этой странице будут публиковаться
+          главные объявления и важные события организации.
+          Следите за обновлениями официальных ресурсов Vanguard.
         </p>
 
-        <a href="about.html" class="news-statement-link">
-            DISCOVER OUR ORGANIZATION ↗
-        </a>
-    </section>
+        <div class="news-featured-footer">
+          <span>ГЛАВНАЯ ПУБЛИКАЦИЯ</span>
+          <a href="about.html">ОБ ОРГАНИЗАЦИИ ↗</a>
+        </div>
+      </div>
+
+    </article>
+  </section>
+
+  <!-- ЛЕНТА НОВОСТЕЙ -->
+
+  <section class="news-feed-section" id="news-feed">
+
+    <div class="news-section-heading">
+      <div>
+        <div class="section-label">02 — ЛЕНТА ПУБЛИКАЦИЙ</div>
+        <h2>ПОСЛЕДНИЕ<br><span>ОБНОВЛЕНИЯ.</span></h2>
+      </div>
+    </div>
+
+    <div class="news-filters">
+      <button class="news-filter active" data-category="all">ВСЕ</button>
+      <button class="news-filter" data-category="organization">ОРГАНИЗАЦИЯ</button>
+      <button class="news-filter" data-category="teams">СОСТАВЫ</button>
+      <button class="news-filter" data-category="tournaments">ТУРНИРЫ</button>
+      <button class="news-filter" data-category="announcements">ОБЪЯВЛЕНИЯ</button>
+    </div>
+
+    <div class="news-grid">
+
+      <article class="news-card" data-category="organization">
+        <div class="news-card-image">
+          <span>V / 01</span>
+        </div>
+
+        <div class="news-card-content">
+          <div class="news-meta">
+            <span>ОРГАНИЗАЦИЯ</span>
+            <span>ИНФОРМАЦИЯ</span>
+          </div>
+
+          <h3>РАЗВИТИЕ VANGUARD ESPORTS</h3>
+
+          <p>
+            Информация о структуре организации,
+            её направлениях и планах развития.
+          </p>
+
+          <div class="news-card-footer">
+            <span>РАЗДЕЛ «О НАС»</span>
+            <a href="about.html">ПОДРОБНЕЕ ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card" data-category="teams">
+        <div class="news-card-image">
+          <span>V / 02</span>
+        </div>
+
+        <div class="news-card-content">
+          <div class="news-meta">
+            <span>СОСТАВЫ</span>
+            <span>КОМАНДЫ</span>
+          </div>
+
+          <h3>СОСТАВЫ ОРГАНИЗАЦИИ</h3>
+
+          <p>
+            Актуальная информация о Main, Academy,
+            Junior и United.
+          </p>
+
+          <div class="news-card-footer">
+            <span>РАЗДЕЛ «СОСТАВЫ»</span>
+            <a href="teams.html">ПОДРОБНЕЕ ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card" data-category="tournaments">
+        <div class="news-card-image">
+          <span>V / 03</span>
+        </div>
+
+        <div class="news-card-content">
+          <div class="news-meta">
+            <span>ТУРНИРЫ</span>
+            <span>РЕЗУЛЬТАТЫ</span>
+          </div>
+
+          <h3>СОРЕВНОВАТЕЛЬНЫЙ ПУТЬ</h3>
+
+          <p>
+            Результаты матчей, участие в лигах
+            и турнирные достижения Vanguard.
+          </p>
+
+          <div class="news-card-footer">
+            <span>ЦЕНТР МАТЧЕЙ</span>
+            <a href="matches.html">ПОДРОБНЕЕ ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card" data-category="announcements">
+        <div class="news-card-image">
+          <span>V / 04</span>
+        </div>
+
+        <div class="news-card-content">
+          <div class="news-meta">
+            <span>ОБЪЯВЛЕНИЯ</span>
+            <span>ОФИЦИАЛЬНО</span>
+          </div>
+
+          <h3>ОФИЦИАЛЬНЫЕ ОБЪЯВЛЕНИЯ</h3>
+
+          <p>
+            Важные сообщения и решения,
+            касающиеся организации.
+          </p>
+
+          <div class="news-card-footer">
+            <span>VANGUARD ESPORTS</span>
+            <a href="contacts.html">СВЯЗЬ ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="news-empty" hidden>
+      <div class="empty-symbol">—</div>
+      <p>В этой категории пока нет публикаций.</p>
+    </div>
+
+  </section>
+
+  <!-- ФИНАЛ -->
+
+  <section class="news-statement">
+    <div class="section-label">VANGUARD ESPORTS</div>
+
+    <h2>WE MOVE<br><span>FORWARD.</span></h2>
+
+    <p>
+      Следите за новостями и оставайтесь частью
+      пути Vanguard Esports.
+    </p>
+
+    <a href="contacts.html" class="news-statement-link">
+      НАШИ КАНАЛЫ СВЯЗИ ↗
+    </a>
+  </section>
 
 </main>
 
 <footer class="footer">
-    <div class="footer-brand">VANGUARD<span> ESPORTS</span></div>
-    <p>MORE THAN A TEAM.</p>
+  <div class="footer-brand">VANGUARD<span> ESPORTS</span></div>
+  <p>MORE THAN A TEAM.</p>
 
-    <div class="footer-bottom">
-        <span>© 2026 VANGUARD ESPORTS</span>
-        <span>BUILT WITH AMBITION.</span>
-    </div>
+  <div class="footer-bottom">
+    <span>© 2026 VANGUARD ESPORTS</span>
+    <span>СОЗДАНО С АМБИЦИЯМИ.</span>
+  </div>
 </footer>
 
 <script src="assets/js/main.js"></script>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-    const filters = document.querySelectorAll(".news-filter");
-    const cards = document.querySelectorAll(".news-card");
-    const emptyMessage = document.querySelector(".news-empty");
-
-    filters.forEach(filter => {
-        filter.addEventListener("click", () => {
-            filters.forEach(item => item.classList.remove("active"));
-            filter.classList.add("active");
-
-            const category = filter.dataset.category;
-            let visibleCount = 0;
-
-            cards.forEach(card => {
-                const visible =
-                    category === "all" ||
-                    card.dataset.category === category;
-
-                card.hidden = !visible;
-
-                if (visible) visibleCount++;
-            });
-
-            emptyMessage.hidden = visibleCount !== 0;
-        });
-    });
-});
-</script>
 
 </body>
 </html>
