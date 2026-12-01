@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Статистика Vanguard Esports: результаты матчей, показатели игроков и история выступлений в Counter-Strike 2.">
+  <title>Статистика — Vanguard Esports</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-logo">VANGUARD</div>
+    <div class="loader-caption">MORE THAN A TEAM</div>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="brand">
+      <div class="brand-symbol">VT</div>
+      <div class="brand-name">VANGUARD<span>ESPORTS</span></div>
+    </a>
+
+    <nav class="navigation">
+      <a href="index.html">ГЛАВНАЯ</a>
+      <a href="teams.html">СОСТАВЫ</a>
+      <a href="matches.html">МАТЧИ</a>
+      <a href="stats.html">СТАТИСТИКА</a>
+      <a href="players.html">ИГРОКИ</a>
+      <a href="news.html">НОВОСТИ</a>
+      <a href="awards.html">НАГРАДЫ</a>
+      <a href="about.html">О НАС</a>
+    </nav>
+
+    <a href="contacts.html" class="header-contact">КОНТАКТЫ ↗</a>
+    <button class="menu-button" id="menuButton" aria-label="Открыть меню">☰</button>
+  </header>
+
+  <main>
+
+    <section class="hero stats-hero">
+      <div class="hero-background"></div>
+
+      <div class="hero-content">
+        <div class="hero-overline">
+          <span class="status-dot"></span>
+          VANGUARD ESPORTS / PERFORMANCE CENTER
+        </div>
+
+        <h1>ЦИФРЫ.<br>РЕЗУЛЬТАТЫ.<br><span>РАЗВИТИЕ.</span></h1>
+
+        <p>
+          Статистика официальных матчей Vanguard Esports.
+          Индивидуальные показатели игроков и результаты выступлений.
+        </p>
+
+        <div class="hero-index">STATISTICS / CS2</div>
+      </div>
+
+      <div class="hero-scroll">ЛИСТАЙТЕ ВНИЗ ↓</div>
+    </section>
+
+    <section class="intro stats-intro">
+      <div class="section-label">01 / ЦЕНТР СТАТИСТИКИ</div>
+
+      <h2>
+        КАЖДЫЙ МАТЧ ОСТАВЛЯЕТ
+        <span>СВОЙ СЛЕД.</span>
+      </h2>
+
+      <p>
+        Здесь собираются результаты официальных встреч и индивидуальные
+        показатели игроков. Статистика обновляется по мере добавления
+        подтверждённых матчей.
+      </p>
+    </section>
+
+    <section class="stats-dashboard" id="statistics">
+
+      <div class="stats-section-heading">
+        <div>
+          <div class="section-label">02 / ОБЩАЯ ИНФОРМАЦИЯ</div>
+          <h2>СТАТИСТИКА <span>ОРГАНИЗАЦИИ.</span></h2>
+        </div>
+
+        <div class="stats-update-label" id="statsUpdate">
+          ДАННЫЕ ЗАГРУЖАЮТСЯ
+        </div>
+      </div>
+
+      <div class="stats-overview-grid">
+
+        <article class="stats-overview-card">
+          <span>ОФИЦИАЛЬНЫЕ СЕРИИ</span>
+          <strong id="totalMatches">—</strong>
+          <small>Зарегистрировано в базе</small>
+        </article>
+
+        <article class="stats-overview-card">
+          <span>СЫГРАННЫЕ КАРТЫ</span>
+          <strong id="totalMaps">—</strong>
+          <small>Без технических результатов</small>
+        </article>
+
+        <article class="stats-overview-card">
+          <span>ПОБЕДЫ НА КАРТАХ</span>
+          <strong id="totalWins">—</strong>
+          <small>По официальным картам</small>
+        </article>
+
+        <article class="stats-overview-card">
+          <span>ИГРОКИ В БАЗЕ</span>
+          <strong id="totalPlayers">—</strong>
+          <small>Уникальные никнеймы</small>
+        </article>
+
+      </div>
+
+      <div class="stats-section-heading stats-ranking-heading">
+        <div>
+          <div class="section-label">03 / ИНДИВИДУАЛЬНЫЕ ПОКАЗАТЕЛИ</div>
+          <h2>ИГРОКИ <span>VANGUARD.</span></h2>
+        </div>
+      </div>
+
+      <div class="stats-controls">
+
+        <div class="stats-control">
+          <label for="statsTeamFilter">СОСТАВ</label>
+          <select id="statsTeamFilter">
+            <option value="all">Все составы</option>
+            <option value="Vanguard Main">Main</option>
+            <option value="Vanguard Academy">Academy</option>
+            <option value="Vanguard Junior">Junior</option>
+            <option value="Vanguard United">United</option>
+          </select>
+        </div>
+
+        <div class="stats-control">
+          <label for="statsTournamentFilter">ТУРНИР</label>
+          <select id="statsTournamentFilter">
+            <option value="all">Все турниры</option>
+            <option value="NLK League">NLK League</option>
+            <option value="EGX LEAGUE">EGX League</option>
+          </select>
+        </div>
+
+        <div class="stats-control">
+          <label for="statsMetricFilter">ПОКАЗАТЕЛЬ</label>
+          <select id="statsMetricFilter">
+            <option value="rating">Rating</option>
+            <option value="kills">Убийства</option>
+            <option value="adr">ADR</option>
+            <option value="hs">HS%</option>
+            <option value="kast">KAST</option>
+            <option value="impact">Impact</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="stats-table-wrapper">
+        <table class="stats-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>ИГРОК</th>
+              <th>КАРТЫ</th>
+              <th>K</th>
+              <th>D</th>
+              <th>ADR</th>
+              <th>HS%</th>
+              <th>RATING</th>
+            </tr>
+          </thead>
+
+          <tbody id="statsPlayersTable">
+            <tr>
+              <td colspan="8" class="stats-loading">
+                ЗАГРУЗКА СТАТИСТИКИ...
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="stats-empty" id="statsEmpty" hidden>
+        <h3>НЕТ ДАННЫХ</h3>
+        <p>Для выбранных параметров пока нет доступной статистики.</p>
+      </div>
+
+      <div class="stats-section-heading stats-matches-heading">
+        <div>
+          <div class="section-label">04 / ИСТОРИЯ ВЫСТУПЛЕНИЙ</div>
+          <h2>МАТЧИ <span>В БАЗЕ.</span></h2>
+        </div>
+      </div>
+
+      <div class="stats-match-list" id="statsMatchList">
+        <div class="stats-loading">
+          ЗАГРУЗКА ИСТОРИИ МАТЧЕЙ...
+        </div>
+      </div>
+
+      <div class="stats-disclaimer">
+        <span>ПРИМЕЧАНИЕ</span>
+        <p>
+          Индивидуальная статистика отображается только при наличии
+          подтверждённых данных. Технические результаты не формируют
+          индивидуальные показатели. Статистика игроков, выступавших
+          в качестве стенд-инов, учитывается в их личной карьере.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="stats-final">
+      <div class="section-label">VANGUARD ESPORTS / PERFORMANCE</div>
+      <h2>РАБОТА<br>ДАЁТ <span>РЕЗУЛЬТАТ.</span></h2>
+      <p>Каждый матч — ещё один шаг вперёд.</p>
+      <a href="teams.html" class="about-link">ПОСМОТРЕТЬ СОСТАВЫ ↗</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">VANGUARD<span> ESPORTS</span></div>
+    <p>MORE THAN A TEAM.</p>
+
+    <div class="footer-bottom">
+      <span>© 2026 VANGUARD ESPORTS</span>
+      <span>СОЗДАНО С АМБИЦИЯМИ.</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
